@@ -19,12 +19,12 @@ Exposed classes:
 See individual module docstrings for more details.
 """
 
-from .ingestion_qc import IngestionQCAgent
-from .numerics import CTGNumericsAgent
-from .vision import StripVisionAgent
-from .audio import AudioAnomalyAgent
-from .fusion import FusionArbiter, StackingFusionArbiter
-from .rl import RLEscalationAgent, SyntheticRLController
+from agents.ingestion_qc import IngestionQCAgent
+from agents.numerics import CTGNumericsAgent
+from agents.vision import StripVisionAgent
+from agents.audio import AudioAnomalyAgent
+from agents.fusion import FusionArbiter, StackingFusionArbiter
+from agents.rl import RLEscalationAgent, SyntheticRLController
 
 __all__ = [
     "IngestionQCAgent",
